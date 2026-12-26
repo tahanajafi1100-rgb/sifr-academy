@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sifr Academy · Java &amp; Python</title>
+    <meta name="description" content="Learn programming from zero in English or Arabic. Python and Java side by side: watch code run line by line, solve exercises that explain themselves, and build twelve projects." />
+    <meta name="theme-color" content="#07070a" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sifr Academy · Programming, from zero" />
+    <meta property="og:description" content="Python and Java side by side, in English and Arabic. Watch code run, solve exercises, build projects." />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%site.webmanifest" />
+    <script>
+      // Set language and direction before the first paint, so Arabic never flashes left-to-right.
+      try {
+        var p = JSON.parse(localStorage.getItem('sifr.prefs.v1') || '{}');
+        var ar = p.lang ? p.lang === 'ar' : /^ar\b/i.test((navigator.languages || [navigator.language])[0] || '');
+        if (ar) { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font: 16px/1.6 system-ui; color: #f3f3f6; max-width: 34rem; margin: 20vh auto; padding: 0 1.5rem">
+        This academy runs code, animations and exercises in your browser, so it needs JavaScript.<br />
+        <span lang="ar" dir="rtl" style="display: block; margin-top: 1rem">تشغّل هذه الأكاديمية الشيفرة والرسوم والتمارين داخل متصفحك، لذلك تحتاج إلى تفعيل JavaScript.</span>
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

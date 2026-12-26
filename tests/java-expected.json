@@ -1,0 +1,302 @@
+{
+ "run/arrow switch over an enum, names in full": {
+  "out": "wait red\nwait other\ngo other\n[1, 2, 3]\n",
+  "err": ""
+ },
+ "run/a fixed locale": {
+  "out": "25 3.50 1,234,567\n2.3 12,345.7\n0.333\n‹3.5›\nabc3.5\n",
+  "err": ""
+ },
+ "run/digits of another script": {
+  "out": "102\n3 true false\nnot a double\n31 63 3 0.047939305137387644\n",
+  "err": ""
+ },
+ "run/override in every legal place": {
+  "out": "3itemtrue0true7\nlowlevelP102\nrun\noops\n",
+  "err": ""
+ },
+ "run/endless recursion": {
+  "out": "caught true null\n",
+  "err": "runtime:5:java.lang.StackOverflowError"
+ },
+ "run/numbers": {
+  "out": "3 1 3.5\n-3 -1 Infinity NaN\n-2147483648\n-9223372036854775808\n12000000000\n0.30000000000000004\n0.33333334\n1.0E10 1.5E-5 100.0 1.23456789E7 0.001\n3 -3 B 65 -56\n98\nb\na1\n3345\n8\n18\n11\n1027\n15\n1.0\n1.6777216E7\n3.3000002\n9223372036854775807 0\n4464\ntrue\n3 -2 2\n1.4142135623730951 1024.0 5 4.5\n2 5.0 -5.0\n",
+  "err": ""
+ },
+ "run/strings": {
+  "out": "12 o 4 8 -1\nWorld|Hello|HELLO, WORLD|HeLLo, WorLd\ntrue true false false\ntrue false true true false true\n1 -1 -1\n4 a#b#c#\n[one][two][three]\nx-y-z ababab pad|\neurt5.2d1cba< 13\nZr\nJello Jello 5\ntab\tquote\"slash\\ unicodeA\n69609650 true true\nDear reader,\n  indented \"quote\"\nbye\ntrue Q 9 false\nnull? null\n",
+  "err": ""
+ },
+ "run/format": {
+  "out": "42    42|42   |00042\n3.14    2.718 1.500000 3\nhi      right|left      |x true\n1,234,567 9,876,543.21 +5 ff 10%\n0.13 1.01 0.3 2.68\nName: Taha, age 20\n  3.14|2.5     |-0003.70\n1.234568e+04\n",
+  "err": ""
+ },
+ "run/control": {
+  "out": "0 2 3 \n3,2,1,3\n00 01 10 11 \none two two three many \nstopping\nnow\n29\n75\nyes\nsafe\nB\n",
+  "err": ""
+ },
+ "run/arrays": {
+  "out": "100 4\n[1, 3, 9, 100]\n0.0 null false 0\n21 6 2 3 [[1, 2, 3], [4, 5, 6]]\n7 true\n[[0, 0, 0], [0, 0, 8]]\n[1, 3, 9, 100, 0, 0]false\n1 1\n7 113\nfalse false true\n",
+  "err": ""
+ },
+ "run/methods": {
+  "out": "3 3.5 x&y\n0 1 6 9\n1 99\n2432902008176640000 610\n2 3 5 7 11 13 17 19 23 29 \nint 5\nlong 5\nint 99\nobject s\nInteger 7\nobject 2.5\n7\n",
+  "err": ""
+ },
+ "run/oop": {
+  "out": "Shape(circle)\nCircle(1.5)\nShape(rect)\nShape(rect)\nsquare\ncircle with area 7.07\n[rect with area 6.00]\n[rect with area 16.00]\n3\nWoofWoof hihi\ntrue false\n2\ncircle! true\ntrue\nanon1anon2\nCircle\n",
+  "err": ""
+ },
+ "run/enums-records": {
+  "out": "static block\nMID 1 5 HIGH LOW true\nmid\nADD=7 MUL=12 \nPoint[x=3, y=4] 3 5.0 true Point[x=0, y=0]\ncaught negative\n1 [Person[name=Sara, age=21]]\n7 3\n",
+  "err": ""
+ },
+ "run/exceptions": {
+  "out": "finally 12\nFor input string: \"1x\"\nfinally 1x\n11\npaid\nnot enough 40.0 LowBalance: not enough\nIndex 2 out of bounds for length 2\nSIOOBE\nRange [2, 1) out of bounds for length 3\nCCE\nNPE\nSOE\njava.lang.ArithmeticException: / by zero\ncleanup\nouter inner\ncause\n1\n",
+  "err": "runtime:21:java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3"
+ },
+ "run/collections": {
+  "out": "[77, 3, 1, 9] 4 2 true\n[1, 3, 9, 77] 77 1\n[77, 9, 3, 1]\n[4, 3, 1]\n{lina=4, mona=4, layla=5, sara=4, yusuf=5, taha=4, karim=5, zain=4, noor=4, omar=4, huda=4, rami=4, dana=4, ali=3, sami=4}\n4 null 0 true\nlina:4 mona:4 layla:5 sara:4 yusuf:5 taha:4 karim:5 zain:4 noor:4 omar:44 huda:4 rami:4 dana:4 sami:4 \nlina mona layla sara yusuf taha karim zain noor omar huda rami dana sami [4, 4, 5, 4, 5, 4, 5, 4, 4, 44, 4, 4, 4, 4]\n{i=4, m=1, p=2, s=4}\n{b=2, a=1}\n[17, 20, 100, 10, 30] false true 6\n[apple, fig, pear]\n[z, a, b] z b z z [a]\n2 [1]\n[3, 1]\nCME\nUOE\nIndex 50 out of bounds for length 3\ntrue false true\n30 63 1 0.047939305137387644 true 17\n[Mona, Zed, ali]\n[ali, Zed, Mona] ali/Zed/Mona\n",
+  "err": ""
+ },
+ "run/generics-lambdas-streams": {
+  "out": "21 Box(n20)\nk9\n9c\n5 12 27\n11 false supplied\n[120, 70, 200]\n47 9.4 20\n<#1,#2,#3,#4,#5>\n[apple, fig, pear] 47 true\n[Sara, Ali, Omar]\nSARA ALI OMAR\n{1=[b], 2=[aa, cc], 3=[ddd]}\nf5 f12 m12 e12 f7 m7 e7 \nfalse none\nrun\n5127203\na1;b2;\n",
+  "err": ""
+ },
+ "run/scanner": {
+  "out": "Name: ‹Taha›\nAge: ‹20›\nTaha 21 []\nTwo numbers: ‹3.5 4.5›\n15.75\n‹yes no›\nyes no|\n‹last line here›\n> last line here\n",
+  "err": ""
+ },
+ "run/init-order": {
+  "out": "main\nBase static\nChild static\nBase field\nBase init\nBase ctor\nChild hook 0\nChild field\nChild ctor 1\nBase field\nBase init\nBase ctor\nChild hook 0\nChild field\nChild ctor 1\n",
+  "err": ""
+ },
+ "run/messages": {
+  "out": "java.lang.StringIndexOutOfBoundsException: Range [5, 3) out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Range [-1, 3) out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Range [0, 10) out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Index 5 out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Index 9 out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Index 9 out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Range [9, 3) out of bounds for length 3\njava.lang.StringIndexOutOfBoundsException: Index 9 out of bounds for length 3\njava.lang.IndexOutOfBoundsException: Index 5 out of bounds for length 2\njava.lang.IndexOutOfBoundsException: Index 5 out of bounds for length 2\njava.lang.IndexOutOfBoundsException: Index 5 out of bounds for length 2\njava.lang.IndexOutOfBoundsException: Index: 5, Size: 2\njava.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 2\njava.lang.ArrayIndexOutOfBoundsException: Index 7 out of bounds for length 3\njava.lang.IndexOutOfBoundsException: Index: 7 Size: 2\njava.lang.IndexOutOfBoundsException: Index: 7, Size: 2\njava.util.NoSuchElementException: null\njava.util.NoSuchElementException: null\njava.util.EmptyStackException: null\njava.util.NoSuchElementException: null\njava.lang.NumberFormatException: For input string: \"\"\njava.lang.NumberFormatException: For input string: \"12a\"\njava.lang.NumberFormatException: Cannot parse null string\njava.lang.NumberFormatException: For input string: \"x\"\njava.lang.NumberFormatException: For input string: \"99999999999\"\njava.lang.NumberFormatException: empty String\njava.util.NoSuchElementException: No value present\njava.lang.NullPointerException: name missing\njava.util.NoSuchElementException: null\njava.util.IllegalFormatConversionException: d != java.lang.String\njava.util.MissingFormatArgumentException: Format specifier '%d'\njava.util.IllegalFormatConversionException: f != java.lang.Integer\njava.lang.IllegalArgumentException: count is negative: -1\njava.lang.IllegalArgumentException: bound must be positive\njava.lang.NegativeArraySizeException: -1\njava.lang.ClassCastException: class java.lang.String cannot be cast to class java.lang.Integer (java.lang.String and java.lang.Integer are in module java.base of loader 'bootstrap')\njava.lang.ArithmeticException: integer overflow\njava.lang.UnsupportedOperationException: null\njava.lang.NullPointerException: Cannot invoke \"String.length()\" because \"q\" is null\njava.lang.NullPointerException: Cannot invoke \"String.trim()\" because \"names[i]\" is null\njava.lang.NullPointerException: Cannot store to int array because \"nums\" is null\njava.lang.NullPointerException: Cannot read the array length because \"nums\" is null\njava.lang.NullPointerException: Cannot read field \"value\" because \"n.next\" is null\njava.lang.NullPointerException: Cannot assign field \"value\" because \"n\" is null\njava.lang.NullPointerException: Cannot invoke \"java.lang.Integer.intValue()\" because \"i\" is null\njava.lang.NullPointerException: Cannot invoke \"java.lang.Integer.intValue()\" because the return value of \"java.util.Map.get(Object)\" is null\njava.lang.NullPointerException: Cannot read field \"value\" because the return value of \"Main.find(String)\" is null\njava.lang.NullPointerException: Cannot invoke \"java.util.List.add(Object)\" because the return value of \"java.util.Map.get(Object)\" is null\n",
+  "err": ""
+ },
+ "run/compact-source": {
+  "out": "Hello, Java 25\n0 1 [1, 2, 3]\n",
+  "err": ""
+ },
+ "bad/semicolon": {
+  "out": "",
+  "err": "compile:3:';' expected"
+ },
+ "bad/undefined variable": {
+  "out": "",
+  "err": "compile:4:cannot find symbol"
+ },
+ "bad/string to int": {
+  "out": "",
+  "err": "compile:3:incompatible types: String cannot be converted to int"
+ },
+ "bad/int to string": {
+  "out": "",
+  "err": "compile:3:incompatible types: int cannot be converted to String"
+ },
+ "bad/lossy": {
+  "out": "",
+  "err": "compile:3:incompatible types: possible lossy conversion from double to int"
+ },
+ "bad/lossy long": {
+  "out": "",
+  "err": "compile:4:incompatible types: possible lossy conversion from long to int"
+ },
+ "bad/float literal": {
+  "out": "",
+  "err": "compile:3:incompatible types: possible lossy conversion from double to float"
+ },
+ "bad/condition int": {
+  "out": "",
+  "err": "compile:4:incompatible types: int cannot be converted to boolean"
+ },
+ "bad/missing return": {
+  "out": "",
+  "err": "compile:4:missing return statement"
+ },
+ "bad/unreachable": {
+  "out": "",
+  "err": "compile:4:unreachable statement"
+ },
+ "bad/uninitialised": {
+  "out": "",
+  "err": "compile:5:variable x might not have been initialized"
+ },
+ "bad/duplicate": {
+  "out": "",
+  "err": "compile:4:variable x is already defined in method main(String[])"
+ },
+ "bad/final": {
+  "out": "",
+  "err": "compile:4:cannot assign a value to final variable MAX"
+ },
+ "bad/static context": {
+  "out": "",
+  "err": "compile:5:non-static variable n cannot be referenced from a static context"
+ },
+ "bad/static context method": {
+  "out": "",
+  "err": "compile:4:non-static method hi() cannot be referenced from a static context"
+ },
+ "bad/private access": {
+  "out": "",
+  "err": "compile:5:secret has private access in A"
+ },
+ "bad/missing import": {
+  "out": "",
+  "err": "compile:3:cannot find symbol"
+ },
+ "bad/unknown class": {
+  "out": "",
+  "err": "compile:3:cannot find symbol"
+ },
+ "bad/unknown method": {
+  "out": "",
+  "err": "compile:4:cannot find symbol"
+ },
+ "bad/array length()": {
+  "out": "",
+  "err": "compile:4:cannot find symbol"
+ },
+ "bad/missing paren": {
+  "out": "",
+  "err": "compile:3:')' or ',' expected"
+ },
+ "bad/unclosed string": {
+  "out": "",
+  "err": "compile:3:unclosed string literal"
+ },
+ "bad/missing brace": {
+  "out": "",
+  "err": "compile:4:reached end of file while parsing"
+ },
+ "bad/abstract new": {
+  "out": "",
+  "err": "compile:4:S is abstract; cannot be instantiated"
+ },
+ "bad/not implemented": {
+  "out": "",
+  "err": "compile:2:T is not abstract and does not override abstract method f() in S"
+ },
+ "bad/weaker access": {
+  "out": "",
+  "err": "compile:2:f() in T cannot implement f() in S"
+ },
+ "bad/checked exception": {
+  "out": "",
+  "err": "compile:4:unreported exception Exception; must be caught or declared to be thrown"
+ },
+ "bad/throw checked": {
+  "out": "",
+  "err": "compile:3:unreported exception Exception; must be caught or declared to be thrown"
+ },
+ "bad/string minus": {
+  "out": "",
+  "err": "compile:4:bad operand types for binary operator '-'"
+ },
+ "bad/int equals string": {
+  "out": "",
+  "err": "compile:4:bad operand types for binary operator '=='"
+ },
+ "bad/wrong args": {
+  "out": "",
+  "err": "compile:4:method add in class Main cannot be applied to given types;"
+ },
+ "bad/wrong arg type": {
+  "out": "",
+  "err": "compile:4:incompatible types: String cannot be converted to int"
+ },
+ "bad/ctor args": {
+  "out": "",
+  "err": "compile:4:constructor P in class P cannot be applied to given types;"
+ },
+ "bad/super ctor": {
+  "out": "",
+  "err": "compile:3:constructor P in class P cannot be applied to given types;"
+ },
+ "bad/incompatible class": {
+  "out": "",
+  "err": "compile:6:incompatible types: Animal cannot be converted to Dog"
+ },
+ "bad/method not on supertype": {
+  "out": "",
+  "err": "compile:6:cannot find symbol"
+ },
+ "bad/effectively final": {
+  "out": "",
+  "err": "compile:5:local variables referenced from a lambda expression must be final or effectively final"
+ },
+ "bad/void value": {
+  "out": "",
+  "err": "compile:4:incompatible types: void cannot be converted to int"
+ },
+ "bad/return in void": {
+  "out": "",
+  "err": "compile:2:incompatible types: unexpected return value"
+ },
+ "bad/else without if": {
+  "out": "",
+  "err": "compile:6:'else' without 'if'"
+ },
+ "bad/break outside": {
+  "out": "",
+  "err": "compile:3:break outside switch or loop"
+ },
+ "bad/primitive generic": {
+  "out": "",
+  "err": "compile:4:unexpected type"
+ },
+ "bad/list wrong type": {
+  "out": "",
+  "err": "compile:5:incompatible types: int cannot be converted to String"
+ },
+ "bad/not a statement": {
+  "out": "",
+  "err": "compile:4:not a statement"
+ },
+ "bad/char quotes": {
+  "out": "",
+  "err": "compile:3:unclosed character literal"
+ },
+ "bad/int too large": {
+  "out": "",
+  "err": "compile:3:integer number too large"
+ },
+ "bad/switch missing default": {
+  "out": "",
+  "err": "compile:4:the switch expression does not cover all possible input values"
+ },
+ "bad/println typo": {
+  "out": "",
+  "err": "compile:3:cannot find symbol"
+ },
+ "bad/no return type": {
+  "out": "",
+  "err": "compile:2:invalid method declaration; return type required"
+ },
+ "bad/scope": {
+  "out": "",
+  "err": "compile:4:cannot find symbol"
+ },
+ "bad/method on primitive": {
+  "out": "",
+  "err": "compile:4:int cannot be dereferenced"
+ },
+ "bad/index string": {
+  "out": "",
+  "err": "compile:4:array required, but String found"
+ },
+ "bad/override slip": {
+  "out": "",
+  "err": "compile:5:method does not override or implement a method from a supertype"
+ },
+ "bad/diamond with wrong arguments": {
+  "out": "",
+  "err": "compile:5:cannot infer type arguments for Pair<>"
+ },
+ "bad/statement in class": {
+  "out": "",
+  "err": "compile:3:<identifier> expected"
+ }
+}
